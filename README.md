@@ -36,9 +36,7 @@ Disease-Prediction/
 ├── Disease_Prediction.ipynb
 ├── heart.csv
 ├── disease_prediction_model.pkl
-├── scaler.pkl
 ├── README.md
-└── requirements.txt
 ```
 
 ---
